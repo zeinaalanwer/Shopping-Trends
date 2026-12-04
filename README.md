@@ -1,4 +1,4 @@
-shopping trends.png
+
 <div align="center">
 
 # 🔴 CUSTOMER SHOPPING BEHAVIOR ANALYSIS
@@ -46,7 +46,7 @@ The analysis helps identify sales opportunities, understand customer preferences
 
 <div align="center">
 
-<img src=("C:\Users\AL-ASSD\Pictures\Saved Pictures\shopping trends.png")
+<img src=("shopping trends.png")
 " width="100%"/>
 
 </div>
