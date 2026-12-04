@@ -1,3 +1,4 @@
+shopping trends.png
 <div align="center">
 
 # 🔴 CUSTOMER SHOPPING BEHAVIOR ANALYSIS
