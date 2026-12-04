@@ -46,8 +46,7 @@ The analysis helps identify sales opportunities, understand customer preferences
 
 <div align="center">
 
-<img src=("shopping trends.png")
-" width="100%"/>
+<img src=("./shopping trends.png")" width="100%"/>
 
 </div>
 
